@@ -27,7 +27,7 @@
     "youtube-search-api": "^1.2.1",
     "sharp": "^0.33.1",
     "canvas": "^2.11.2",
-    "chart.js": "^4.4.1",
+    "chart.js": "^3.9.1",
     "chartjs-node-canvas": "^4.1.6",
     "qrcode": "^1.5.3",
     "translate": "^2.0.3",
